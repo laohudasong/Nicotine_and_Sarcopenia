@@ -1,0 +1,89 @@
+# This file was created Sun Nov 16 21:24:20 2025
+# Created by:
+#                       :-) GROMACS - gmx rmsf, 2025.3 (-:
+# 
+# Executable:   D:\GROMACS-2025.3_GPU_Windows-AMD64-AVX2_CUDA1281_msvc\bin\gmx.exe
+# Data prefix:  D:\GROMACS-2025.3_GPU_Windows-AMD64-AVX2_CUDA1281_msvc
+# Working dir:  D:\fenzidonglixuemoni\DAIPAO\fu\AF_O60543\5-molecule
+# Command line:
+#   gmx rmsf -s md.tpr -f md_fit.xtc -res -n index.ndx -o rmsf_protein.xvg -oq bfactor.pdb
+# gmx rmsf is part of G R O M A C S:
+#
+# Gallium Rubidium Oxygen Manganese Argon Carbon Silicon
+#
+@    title "RMS fluctuation"
+@    xaxis  label "Residue"
+@    yaxis  label "(nm)"
+@TYPE xy
+   35   0.1244
+   36   0.0660
+   37   0.0565
+   38   0.1892
+   39   0.0976
+   40   0.0833
+   41   0.0651
+   42   0.1171
+   43   0.1227
+   44   0.1276
+   45   0.0924
+   46   0.0849
+   47   0.1860
+   48   0.1379
+   49   0.0637
+   50   0.0963
+   51   0.1349
+   52   0.0604
+   53   0.0950
+   54   0.0738
+   55   0.0630
+   56   0.1708
+   57   0.0825
+   58   0.0674
+   59   0.0659
+   60   0.0794
+   61   0.0720
+   62   0.0560
+   63   0.0757
+   64   0.1276
+   65   0.0676
+   66   0.0752
+   67   0.1054
+   68   0.0857
+   69   0.1241
+   70   0.1502
+   71   0.1436
+   72   0.1431
+   73   0.0847
+   74   0.0918
+   75   0.0865
+   76   0.0942
+   77   0.1097
+   78   0.1300
+   79   0.2407
+   80   0.1559
+   81   0.0936
+   82   0.0948
+   83   0.0923
+   84   0.1019
+   85   0.1567
+   86   0.1102
+   87   0.1516
+   88   0.1765
+   89   0.1652
+   90   0.0829
+   91   0.2005
+   92   0.1036
+   93   0.0832
+   94   0.0755
+   95   0.1052
+   96   0.1106
+   97   0.0648
+   98   0.1423
+   99   0.0618
+  100   0.0974
+  101   0.0757
+  102   0.1212
+  103   0.1940
+  104   0.3174
+  105   0.3867
+  106   1.4589
